@@ -88,15 +88,6 @@ A passionate **Full Stack Developer** and S1 Informatics Engineering student at 
 
 ---
 
-### 📊 My GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=roynyk&show_icons=true&theme=tokyonight&icon_color=22c55e&text_color=abb2bf&bg_color=09090b&title_color=22c55e" alt="Roy's GitHub Stats" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roynyk&layout=compact&theme=tokyonight&icon_color=22c55e&text_color=abb2bf&bg_color=09090b&title_color=22c55e" alt="Top Languages" height="180px" />
-</p>
-
----
-
 <p align="center">
   <i>Let's connect and build something awesome together!</i><br/>
   <b>Roy Natanael Saing • 2026</b>
